@@ -1,6 +1,6 @@
 # Sabonaria Aurora: Impressão de etiquetas (DEMO)
 
-Conversão do aplicativo fornecido: **servidor em Java 17**, mantendo a interface HTML/CSS/JavaScript de impressão e seus três modelos (chão, plataforma, WH180). O banco original foi substituído por 12 linhas fictícias em `banco_embutido.csv`.
+Conversão do aplicativo fornecido: **servidor em Java 17**, mantendo a interface HTML/CSS/JavaScript de impressão e seus três modelos (chão, plataforma, WH180). O banco original foi substituído por 14 linhas fictícias em `banco_embutido.csv`.
 
 ## Publicar no Render
 1. Extraia os arquivos do ZIP e coloque **todos na raiz** de um repositório dedicado no GitHub.
@@ -17,3 +17,6 @@ Pesquise `SB-A001`, `SB-L002` ou `SB-P003`, selecione o modelo de etiqueta e abr
 - Impressão física, dimensões e bibliotecas externas de QR/Excel precisam ser verificadas no navegador e impressora de destino. O QR e o suporte XLSX do app original usam bibliotecas CDN e exigem internet.
 - Para a apresentação, use uma janela anônima/perfil novo para evitar cadastros reais salvos anteriormente no navegador.
 - Não utilizar dados reais ou informações pessoais. O código é um protótipo demonstrativo, não um produto homologado.
+
+## Alteração adicional
+CLASSIF com `producao_dia+producao_noite` é exibida como `producao dia / producao noite`. Modelo `YPE` usa logo demonstrativo Sabão Ypê; demais modelos usam Sabão Aurora. Logotipos ilustrativos gerados com Microsoft Copilot.
